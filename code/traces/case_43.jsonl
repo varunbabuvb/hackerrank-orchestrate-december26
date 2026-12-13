@@ -1,0 +1,14 @@
+{"ts":"2026-12-12T17:13:35.885409+00:00","event":"case_start","case_id":"case_43","as_of":"2026-03-24"}
+{"ts":"2026-12-12T17:13:35.885453+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_09"},"result_summary":"loaded campaign_briefs\\samsung.md (749 chars)"}
+{"ts":"2026-12-12T17:13:35.885471+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_43"},"result_summary":"1 scopes (1 eligible)"}
+{"ts":"2026-12-12T17:13:35.885483+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_09"},"result_summary":"8 ads (1 peer)"}
+{"ts":"2026-12-12T17:13:35.885493+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_333"],"as_of":"2026-03-24"},"result_summary":"2 deliveries"}
+{"ts":"2026-12-12T17:13:35.885503+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":2,"as_of":"2026-03-24"},"result_summary":"4 latest snapshots (5 visible rows)"}
+{"ts":"2026-12-12T17:13:35.885513+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":2,"as_of":"2026-03-24"},"result_summary":"2 latest snapshots (2 visible rows)"}
+{"ts":"2026-12-12T17:13:35.885524+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_333"],"as_of":"2026-03-24"},"result_summary":"1 active limits"}
+{"ts":"2026-12-12T17:13:35.885534+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":2,"as_of":"2026-03-24"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-12T17:13:35.885544+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":2,"as_of":"2026-03-24"},"result_summary":"0 segment reports"}
+{"ts":"2026-12-12T17:13:35.886019+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_43"},"result_summary":"1 allocs, unalloc=0"}
+{"ts":"2026-12-12T17:13:35.886044+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":3},"result_summary":"3 ads with cached VLM metadata"}
+{"ts":"2026-12-12T17:13:41.881582+00:00","event":"llm_call","model":"gemini-3.5-flash-lite","cached":false,"stage":"agent_decide","input_tokens":4104,"output_tokens":1302,"latency_s":3.1,"verifier_errors":[]}
+{"ts":"2026-12-12T17:13:41.881614+00:00","event":"case_end","case_id":"case_43","status":"pass"}

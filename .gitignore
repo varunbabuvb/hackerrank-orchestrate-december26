@@ -1,0 +1,42 @@
+# --- Secrets & local environment ---
+.env
+*.env
+code/.env
+!.env.example
+!code/.env.example
+*.pem
+*.key
+
+# --- Local planning (keep out of GitHub) ---
+implementation_plan.md
+
+# --- Submission artifacts & transcripts (per AGENTS.md / SUBMISSION.md) ---
+output.csv
+code.zip
+chat_transcript.zip
+log.txt
+agent-trace/
+agent-trace.zip
+submission-stage/
+
+# --- Runtime LLM caches & checkpoints ---
+code/cache/llm_cache/
+code/cache/ckpt_*.jsonl
+code/cache/*_sample.csv
+code/cache/usage_ledger.jsonl
+
+# --- Python / virtualenvs / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

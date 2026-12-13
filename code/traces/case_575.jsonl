@@ -1,0 +1,14 @@
+{"ts":"2026-12-13T07:21:41.249081+00:00","event":"case_start","case_id":"case_575","as_of":"2026-05-14"}
+{"ts":"2026-12-13T07:21:41.249116+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_07"},"result_summary":"loaded campaign_briefs\\dailyobjects.md (681 chars)"}
+{"ts":"2026-12-13T07:21:41.249129+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_575"},"result_summary":"2 scopes (2 eligible)"}
+{"ts":"2026-12-13T07:21:41.249138+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_07"},"result_summary":"6 ads (0 peer)"}
+{"ts":"2026-12-13T07:21:41.249146+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_1029","scope_1030"],"as_of":"2026-05-14"},"result_summary":"3 deliveries"}
+{"ts":"2026-12-13T07:21:41.249154+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":3,"as_of":"2026-05-14"},"result_summary":"7 latest snapshots (7 visible rows)"}
+{"ts":"2026-12-13T07:21:41.249162+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":3,"as_of":"2026-05-14"},"result_summary":"3 latest snapshots (3 visible rows)"}
+{"ts":"2026-12-13T07:21:41.249169+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_1029","scope_1030"],"as_of":"2026-05-14"},"result_summary":"2 active limits"}
+{"ts":"2026-12-13T07:21:41.249175+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":3,"as_of":"2026-05-14"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-13T07:21:41.249182+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":3,"as_of":"2026-05-14"},"result_summary":"0 segment reports"}
+{"ts":"2026-12-13T07:21:41.249591+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_575"},"result_summary":"2 allocs, unalloc=40"}
+{"ts":"2026-12-13T07:21:41.249610+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":2},"result_summary":"1 ads with cached VLM metadata"}
+{"ts":"2026-12-13T07:21:46.570791+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_decide","input_tokens":3620,"output_tokens":1049,"latency_s":3.98,"verifier_errors":[]}
+{"ts":"2026-12-13T07:21:46.570807+00:00","event":"case_end","case_id":"case_575","status":"pass"}

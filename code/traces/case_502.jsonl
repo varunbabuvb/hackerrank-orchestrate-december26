@@ -1,0 +1,15 @@
+{"ts":"2026-12-13T07:15:03.920970+00:00","event":"case_start","case_id":"case_502","as_of":"2026-01-31"}
+{"ts":"2026-12-13T07:15:03.920982+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_01"},"result_summary":"loaded campaign_briefs\\ikea.md (644 chars)"}
+{"ts":"2026-12-13T07:15:03.920985+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_502"},"result_summary":"3 scopes (1 eligible)"}
+{"ts":"2026-12-13T07:15:03.920987+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_01"},"result_summary":"9 ads (0 peer)"}
+{"ts":"2026-12-13T07:15:03.921091+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_1320","scope_1321","scope_1322"],"as_of":"2026-01-31"},"result_summary":"4 deliveries"}
+{"ts":"2026-12-13T07:15:03.921093+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":4,"as_of":"2026-01-31"},"result_summary":"9 latest snapshots (9 visible rows)"}
+{"ts":"2026-12-13T07:15:03.921095+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":4,"as_of":"2026-01-31"},"result_summary":"3 latest snapshots (3 visible rows)"}
+{"ts":"2026-12-13T07:15:03.921097+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_1320","scope_1321","scope_1322"],"as_of":"2026-01-31"},"result_summary":"0 active limits"}
+{"ts":"2026-12-13T07:15:03.921099+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":4,"as_of":"2026-01-31"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-13T07:15:03.921101+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":4,"as_of":"2026-01-31"},"result_summary":"0 segment reports"}
+{"ts":"2026-12-13T07:15:03.921237+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_502"},"result_summary":"1 allocs, unalloc=0"}
+{"ts":"2026-12-13T07:15:03.921242+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":2},"result_summary":"2 ads with cached VLM metadata"}
+{"ts":"2026-12-13T07:15:08.362249+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_decide","input_tokens":3698,"output_tokens":970,"latency_s":2.84,"verifier_errors":["comparisons_json[0]: analyzed comparison_id 'comp_01' not visible by as_of 2026-01-31"]}
+{"ts":"2026-12-13T07:15:13.918137+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_repair","input_tokens":3761,"output_tokens":796,"latency_s":2.39,"verifier_errors":[]}
+{"ts":"2026-12-13T07:15:13.918170+00:00","event":"case_end","case_id":"case_502","status":"repaired"}

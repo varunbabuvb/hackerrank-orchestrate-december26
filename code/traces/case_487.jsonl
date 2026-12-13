@@ -1,0 +1,14 @@
+{"ts":"2026-12-13T07:13:49.975153+00:00","event":"case_start","case_id":"case_487","as_of":"2026-01-27"}
+{"ts":"2026-12-13T07:13:49.975184+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_01"},"result_summary":"loaded campaign_briefs\\ikea.md (644 chars)"}
+{"ts":"2026-12-13T07:13:49.975196+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_487"},"result_summary":"1 scopes (1 eligible)"}
+{"ts":"2026-12-13T07:13:49.975205+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_01"},"result_summary":"9 ads (0 peer)"}
+{"ts":"2026-12-13T07:13:49.975212+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_576"],"as_of":"2026-01-27"},"result_summary":"2 deliveries"}
+{"ts":"2026-12-13T07:13:49.975219+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":2,"as_of":"2026-01-27"},"result_summary":"4 latest snapshots (4 visible rows)"}
+{"ts":"2026-12-13T07:13:49.975226+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":2,"as_of":"2026-01-27"},"result_summary":"2 latest snapshots (2 visible rows)"}
+{"ts":"2026-12-13T07:13:49.975233+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_576"],"as_of":"2026-01-27"},"result_summary":"1 active limits"}
+{"ts":"2026-12-13T07:13:49.975240+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":2,"as_of":"2026-01-27"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-13T07:13:49.975246+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":2,"as_of":"2026-01-27"},"result_summary":"0 segment reports"}
+{"ts":"2026-12-13T07:13:49.975547+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_487"},"result_summary":"1 allocs, unalloc=60"}
+{"ts":"2026-12-13T07:13:49.975563+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":2},"result_summary":"2 ads with cached VLM metadata"}
+{"ts":"2026-12-13T07:13:56.259813+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_decide","input_tokens":3021,"output_tokens":853,"latency_s":2.74,"verifier_errors":[]}
+{"ts":"2026-12-13T07:13:56.259830+00:00","event":"case_end","case_id":"case_487","status":"pass"}

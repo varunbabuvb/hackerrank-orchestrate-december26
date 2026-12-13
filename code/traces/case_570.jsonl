@@ -1,0 +1,15 @@
+{"ts":"2026-12-13T07:21:02.780372+00:00","event":"case_start","case_id":"case_570","as_of":"2026-06-04"}
+{"ts":"2026-12-13T07:21:02.780408+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_03"},"result_summary":"loaded campaign_briefs\\starbucks.md (1080 chars)"}
+{"ts":"2026-12-13T07:21:02.780421+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_570"},"result_summary":"2 scopes (1 eligible)"}
+{"ts":"2026-12-13T07:21:02.780430+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_03"},"result_summary":"9 ads (1 peer)"}
+{"ts":"2026-12-13T07:21:02.780439+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_1335","scope_1336"],"as_of":"2026-06-04"},"result_summary":"3 deliveries"}
+{"ts":"2026-12-13T07:21:02.780446+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":3,"as_of":"2026-06-04"},"result_summary":"6 latest snapshots (6 visible rows)"}
+{"ts":"2026-12-13T07:21:02.780453+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":3,"as_of":"2026-06-04"},"result_summary":"3 latest snapshots (3 visible rows)"}
+{"ts":"2026-12-13T07:21:02.780460+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_1335","scope_1336"],"as_of":"2026-06-04"},"result_summary":"4 active limits"}
+{"ts":"2026-12-13T07:21:02.780467+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":3,"as_of":"2026-06-04"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-13T07:21:02.780474+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":3,"as_of":"2026-06-04"},"result_summary":"4 segment reports"}
+{"ts":"2026-12-13T07:21:02.780960+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_570"},"result_summary":"1 allocs, unalloc=0"}
+{"ts":"2026-12-13T07:21:02.780978+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":4},"result_summary":"3 ads with cached VLM metadata"}
+{"ts":"2026-12-13T07:21:09.116629+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_decide","input_tokens":4849,"output_tokens":890,"latency_s":2.52,"verifier_errors":["comparisons_json[0]: analyzed comparison_id 'internal_ad_12_vs_ad_13' not visible by as_of 2026-06-04"]}
+{"ts":"2026-12-13T07:21:15.435116+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_repair","input_tokens":4921,"output_tokens":828,"latency_s":2.84,"verifier_errors":[]}
+{"ts":"2026-12-13T07:21:15.435139+00:00","event":"case_end","case_id":"case_570","status":"repaired"}

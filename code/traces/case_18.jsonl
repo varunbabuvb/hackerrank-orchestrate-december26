@@ -1,0 +1,15 @@
+{"ts":"2026-12-12T17:10:12.347725+00:00","event":"case_start","case_id":"case_18","as_of":"2026-04-13"}
+{"ts":"2026-12-12T17:10:12.347737+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_17"},"result_summary":"loaded campaign_briefs\\renault.md (661 chars)"}
+{"ts":"2026-12-12T17:10:12.347740+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_18"},"result_summary":"4 scopes (2 eligible)"}
+{"ts":"2026-12-12T17:10:12.347742+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_17"},"result_summary":"8 ads (2 peer)"}
+{"ts":"2026-12-12T17:10:12.347744+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_12","scope_122","scope_16","scope_20"],"as_of":"2026-04-13"},"result_summary":"16 deliveries"}
+{"ts":"2026-12-12T17:10:12.347746+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":16,"as_of":"2026-04-13"},"result_summary":"32 latest snapshots (32 visible rows)"}
+{"ts":"2026-12-12T17:10:12.347748+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":16,"as_of":"2026-04-13"},"result_summary":"16 latest snapshots (16 visible rows)"}
+{"ts":"2026-12-12T17:10:12.347750+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_12","scope_122","scope_16","scope_20"],"as_of":"2026-04-13"},"result_summary":"0 active limits"}
+{"ts":"2026-12-12T17:10:12.347752+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":16,"as_of":"2026-04-13"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-12T17:10:12.347754+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":16,"as_of":"2026-04-13"},"result_summary":"0 segment reports"}
+{"ts":"2026-12-12T17:10:12.348293+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_18"},"result_summary":"2 allocs, unalloc=54"}
+{"ts":"2026-12-12T17:10:12.348305+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":6},"result_summary":"6 ads with cached VLM metadata"}
+{"ts":"2026-12-12T17:10:19.055627+00:00","event":"llm_call","model":"gemini-3.5-flash-lite","cached":false,"stage":"agent_decide","input_tokens":7739,"output_tokens":1340,"latency_s":3.75,"verifier_errors":["comparisons_json[0]: analyzed comparison_id 'comp_west_midlands_london_allocation' not visible by as_of 2026-04-13"]}
+{"ts":"2026-12-12T17:10:24.440904+00:00","event":"llm_call","model":"gemini-3.5-flash-lite","cached":false,"stage":"agent_repair","input_tokens":7808,"output_tokens":1264,"latency_s":3.14,"verifier_errors":[]}
+{"ts":"2026-12-12T17:10:24.440924+00:00","event":"case_end","case_id":"case_18","status":"repaired"}

@@ -1,0 +1,15 @@
+{"ts":"2026-12-13T05:29:14.965638+00:00","event":"case_start","case_id":"case_183","as_of":"2026-12-19"}
+{"ts":"2026-12-13T05:29:14.965660+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_11"},"result_summary":"loaded campaign_briefs\\barnes-and-noble.md (810 chars)"}
+{"ts":"2026-12-13T05:29:14.965666+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_183"},"result_summary":"3 scopes (2 eligible)"}
+{"ts":"2026-12-13T05:29:14.965670+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_11"},"result_summary":"5 ads (0 peer)"}
+{"ts":"2026-12-13T05:29:14.965674+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_749","scope_750","scope_751"],"as_of":"2026-12-19"},"result_summary":"6 deliveries"}
+{"ts":"2026-12-13T05:29:14.965677+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":6,"as_of":"2026-12-19"},"result_summary":"12 latest snapshots (12 visible rows)"}
+{"ts":"2026-12-13T05:29:14.965680+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":6,"as_of":"2026-12-19"},"result_summary":"6 latest snapshots (6 visible rows)"}
+{"ts":"2026-12-13T05:29:14.965683+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_749","scope_750","scope_751"],"as_of":"2026-12-19"},"result_summary":"0 active limits"}
+{"ts":"2026-12-13T05:29:14.965690+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":6,"as_of":"2026-12-19"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-13T05:29:14.965693+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":6,"as_of":"2026-12-19"},"result_summary":"0 segment reports"}
+{"ts":"2026-12-13T05:29:14.966019+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_183"},"result_summary":"1 allocs, unalloc=0"}
+{"ts":"2026-12-13T05:29:14.966031+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":2},"result_summary":"2 ads with cached VLM metadata"}
+{"ts":"2026-12-13T05:29:35.785277+00:00","event":"llm_call","model":"gemini-3.5-flash-lite","cached":false,"stage":"agent_decide","input_tokens":5045,"output_tokens":892,"latency_s":3.23,"verifier_errors":["comparisons_json[0]: analyzed comparison_id 'delivery_1461' not visible by as_of 2026-12-19"]}
+{"ts":"2026-12-13T05:29:41.606774+00:00","event":"llm_call","model":"gemini-3.5-flash-lite","cached":false,"stage":"agent_repair","input_tokens":5110,"output_tokens":855,"latency_s":3.06,"verifier_errors":[]}
+{"ts":"2026-12-13T05:29:41.606788+00:00","event":"case_end","case_id":"case_183","status":"repaired"}
