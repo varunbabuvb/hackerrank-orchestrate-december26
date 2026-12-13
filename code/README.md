@@ -6,6 +6,20 @@
 
 This solution implements a hybrid multimodal agent and full evaluator across 30 client campaigns and 500 scored requests:
 
+```mermaid
+flowchart LR
+    A["marketing_requests.csv"] --> R["Retrieve (data.py)<br/>8 SQLite DBs + 30 briefs<br/>strict as_of cutoff"]
+    M["dataset/media/<br/>60 .jpg + 28 .mp4"] --> MI["One-Time VLM Indexer (media.py)<br/>cache/media_index.json"]
+    MI --> D
+    R --> P["Propose (metrics.py)<br/>exact metrics, A/B pooling,<br/>feasible draft solver"]
+    P --> D["Decide (agent.py)<br/>Gemini LLM call + hash cache"]
+    D --> V["Verify (verifier.py)<br/>schema, caps, budget, as_of, IDs"]
+    V -- "fail (max 1 repair;<br/>1 HARD escalation)" --> D
+    V -- "pass (or flagged fallback)" --> W["output.csv + code/traces/<br/>+ usage ledger"]
+    W --> E["Evaluator (evaluation/main.py)<br/>checks.py + batched judge.py"]
+    E --> O["evaluation/evaluation.md<br/>evaluation/usage_report.md"]
+```
+
 1. **Retrieve (`code/data.py`):** Loads all 8 SQLite databases and 30 campaign briefs read-only with strict `as_of` temporal filtering (`reported_on <= as_of`, latest snapshot per delivery/event or delivery/metric). Every read is logged as a structured tool call in `code/traces/<case_id>.jsonl`.
 2. **Pre-index Media (`code/media.py`):** One-time Gemini VLM pass over all 88 creative assets (60 `.jpg` images + 28 `.mp4` videos) cached in `code/cache/media_index.json` with timestamped video segments, on-screen text, opening hooks, and CTA details.
 3. **Propose (`code/metrics.py`):** Exact calculation of all 3 objectives (`cost_per_outcome`, `net_value`, `max_confirmed_outcomes`), secondary guardrail checks (`<=` / `>=`), pooled A/B arm statistics, and a greedy cap-respecting draft allocation solver.

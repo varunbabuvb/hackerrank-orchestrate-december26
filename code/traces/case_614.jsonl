@@ -1,0 +1,15 @@
+{"ts":"2026-12-13T07:25:43.665012+00:00","event":"case_start","case_id":"case_614","as_of":"2026-12-11"}
+{"ts":"2026-12-13T07:25:43.665085+00:00","event":"tool_call","tool":"get_campaign_brief","args":{"campaign_id":"campaign_04"},"result_summary":"loaded campaign_briefs\\cadbury.md (1057 chars)"}
+{"ts":"2026-12-13T07:25:43.665099+00:00","event":"tool_call","tool":"query_case_scopes","args":{"case_id":"case_614"},"result_summary":"2 scopes (1 eligible)"}
+{"ts":"2026-12-13T07:25:43.665109+00:00","event":"tool_call","tool":"query_ads","args":{"campaign_id":"campaign_04"},"result_summary":"8 ads (1 peer)"}
+{"ts":"2026-12-13T07:25:43.665116+00:00","event":"tool_call","tool":"query_deliveries","args":{"scope_ids":["scope_1373","scope_1374"],"as_of":"2026-12-11"},"result_summary":"3 deliveries"}
+{"ts":"2026-12-13T07:25:43.665124+00:00","event":"tool_call","tool":"query_outcome_reports","args":{"delivery_count":3,"as_of":"2026-12-11"},"result_summary":"6 latest snapshots (6 visible rows)"}
+{"ts":"2026-12-13T07:25:43.665132+00:00","event":"tool_call","tool":"query_secondary_reports","args":{"delivery_count":3,"as_of":"2026-12-11"},"result_summary":"3 latest snapshots (3 visible rows)"}
+{"ts":"2026-12-13T07:25:43.665139+00:00","event":"tool_call","tool":"query_ad_limits","args":{"scope_ids":["scope_1373","scope_1374"],"as_of":"2026-12-11"},"result_summary":"4 active limits"}
+{"ts":"2026-12-13T07:25:43.665146+00:00","event":"tool_call","tool":"query_ab_tests","args":{"delivery_count":3,"as_of":"2026-12-11"},"result_summary":"0 comparisons (0 arm rows)"}
+{"ts":"2026-12-13T07:25:43.665153+00:00","event":"tool_call","tool":"query_video_segments","args":{"delivery_count":3,"as_of":"2026-12-11"},"result_summary":"7 segment reports"}
+{"ts":"2026-12-13T07:25:43.665690+00:00","event":"tool_call","tool":"propose_draft_allocation","args":{"case_id":"case_614"},"result_summary":"2 allocs, unalloc=0"}
+{"ts":"2026-12-13T07:25:43.665709+00:00","event":"tool_call","tool":"lookup_media_index","args":{"ads_in_dossier":4},"result_summary":"4 ads with cached VLM metadata"}
+{"ts":"2026-12-13T07:25:52.558994+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_decide","input_tokens":5408,"output_tokens":1182,"latency_s":5.89,"verifier_errors":["comparisons_json[0]: analyzed comparison_id 'ad_21_vs_ad_23' not visible by as_of 2026-12-11"]}
+{"ts":"2026-12-13T07:25:56.298702+00:00","event":"llm_call","model":"gemini-3.1-flash-lite","cached":false,"stage":"agent_repair","input_tokens":5478,"output_tokens":1020,"latency_s":3.63,"verifier_errors":[]}
+{"ts":"2026-12-13T07:25:56.298720+00:00","event":"case_end","case_id":"case_614","status":"repaired"}
